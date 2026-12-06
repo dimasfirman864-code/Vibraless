@@ -12,7 +12,7 @@ jobs:
           distribution: temurin
           java-version: 17
       - name: Ekstrak proyek
-        run: unzip -q vibraless-android-project.zip
+        run: unzip -q vibraless-v3.zip
       - name: Build
         working-directory: vibraless
         run: chmod +x gradlew && ./gradlew assembleDebug --stacktrace
